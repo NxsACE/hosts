@@ -25,3 +25,4 @@ cat /etc/hosts | while read -r ip nume aliasuri; do
 
     verifica_ip "$nume" "$ip" "$DNS_SERVER"
 done
+echo "modificat de studentul A"
